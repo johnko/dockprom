@@ -9,7 +9,7 @@ services:
     container_name: alertmanager
     expose:
       - 9093
-    image: prom/alertmanager:v0.35.0
+    image: prom/alertmanager:v0.35.1
     labels:
       org.label-schema.group: monitoring
     networks:
